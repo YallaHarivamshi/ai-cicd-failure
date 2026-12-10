@@ -37,10 +37,9 @@ spec:
     }
 
     options {
-        timestamps()
-        timeout(time: 45, unit: 'MINUTES')
-        disableConcurrentBuilds()
-    }
+    timeout(time: 45, unit: 'MINUTES')
+    disableConcurrentBuilds()
+}
 
     environment {
         APP_NAME = 'ai-cicd-nodeapp'
